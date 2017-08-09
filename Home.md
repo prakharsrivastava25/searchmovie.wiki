@@ -8,4 +8,10 @@ To start the movie app make use of the following commands:
 
     npm install
 
-    ng serve --watch
+    sudo docker build -t movieapp . -f Dockerfile
+
+    sudo docker run -p 8080:3000 movieapp
+
+Now you can access the movieapp by using the following link in browser:
+
+    localhost:8080
